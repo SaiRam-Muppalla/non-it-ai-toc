@@ -188,7 +188,6 @@ class DocumentGenerator:
 
         return (
             "## 4. Industry Analysis\n\n"
-            "*Output from Agent 1 — Industry Analysis Agent*\n\n"
             "### Export Industry Workflow Overview\n\n"
             f"```\n{workflow}\n```\n\n"
             "### Common Manual Tasks by Department\n"
@@ -211,7 +210,6 @@ class DocumentGenerator:
 
         return (
             "## 5. Full Curriculum Table of Contents\n\n"
-            "*Output from Agent 2 — Corporate L&D Architect Agent*\n\n"
             "| Module | Title | Duration |\n"
             "|--------|-------|----------|\n"
             f"{rows}\n\n"
@@ -220,7 +218,7 @@ class DocumentGenerator:
 
     def _section_module_breakdown(self) -> str:
         toc = self._c.get("table_of_contents", [])
-        sections = ["## 6. Detailed Module Breakdown\n\n*Output from Agent 2 — Corporate L&D Architect Agent*"]
+        sections = ["## 6. Detailed Module Breakdown"]
 
         for m in toc:
             objectives = "\n".join(f"- {o}" for o in m.get("learning_objectives", []))
@@ -243,7 +241,7 @@ class DocumentGenerator:
 
     def _section_tools(self) -> str:
         tools = self._c.get("tools", [])
-        sections = ["## 7. Tools and Platforms\n\n*Output from Agent 3 — Tool Discovery Agent*\n\nAll tools are recommended for non-technical employees. No coding or installation expertise required.\n"]
+        sections = ["## 7. Tools and Platforms\n\nAll tools listed below are recommended for non-technical employees. No coding or installation expertise is required.\n"]
 
         for i, tool in enumerate(tools, 1):
             helps = "\n".join(f"  - {h}" for h in tool.get("how_it_helps_employees", []))
@@ -261,7 +259,7 @@ class DocumentGenerator:
 
     def _section_use_cases(self) -> str:
         use_cases = self._c.get("use_cases", {})
-        sections = ["## 8. Business Use Cases\n\n*Output from Agent 4 — Corporate Use Case Design Agent*\n"]
+        sections = ["## 8. Business Use Cases\n"]
 
         dept_labels = {
             "accounts_team": "Accounts Team",
@@ -290,7 +288,7 @@ class DocumentGenerator:
 
     def _section_exercises(self) -> str:
         exercises = self._c.get("exercises", [])
-        sections = ["## 9. Hands-on Exercises\n\n*Output from Agent 5 — Hands-on Exercise Design Agent*\n"]
+        sections = ["## 9. Hands-on Exercises\n"]
 
         for ex in exercises:
             sections.append(
@@ -341,7 +339,6 @@ class DocumentGenerator:
 
         return (
             "## 10. Training Delivery Plan\n\n"
-            "*Output from Agent 6 — Training Delivery Design Agent*\n\n"
             "### Programme Overview\n\n"
             f"| Parameter | Detail |\n"
             f"|-----------|--------|\n"
@@ -379,7 +376,6 @@ class DocumentGenerator:
 
         return (
             "## 11. Trainer Guidelines\n\n"
-            "*Output from Agent 6 — Training Delivery Design Agent*\n\n"
             "### Core Trainer Principles\n\n"
             f"{guide_lines}\n\n"
             "### Interactive Activities\n"
@@ -419,12 +415,16 @@ class DocumentGenerator:
         for pp in policy.get("policy_points", []):
             policy_md += f"\n**{pp['point']}:** {pp['detail']}\n"
 
+        # Clean up the principle text to avoid redundant "Golden Rule" prefix
+        principle = privacy.get("principle", "")
+        if principle.startswith("The Golden Rule: "):
+            principle = principle[len("The Golden Rule: "):]
+
         return (
             "## 12. AI Safety and Compliance\n\n"
-            "*Output from Agent 7 — Security & Compliance Agent*\n\n"
             f"{overview}\n\n"
             "### Data Privacy Guidelines\n\n"
-            f"**Golden Rule:** {privacy.get('principle', '')}\n\n"
+            f"**Golden Rule:** {principle}\n\n"
             "**Safe to use with AI:**\n\n"
             f"{safe_items}\n\n"
             "**Never use with AI:**\n\n"
@@ -453,7 +453,6 @@ class DocumentGenerator:
 
         return (
             "## 13. Post-Training Adoption Plan\n\n"
-            "*Output from Agent 7 — Security & Compliance Agent*\n\n"
             "### Week 1 — Immediate Actions\n\n"
             f"{w1}\n\n"
             "### Weeks 2–4 — Building the Habit\n\n"
@@ -480,7 +479,6 @@ class DocumentGenerator:
 
         return (
             "## 14. Internal Audit Review\n\n"
-            "*Output from Agent 8 — L&D Quality Audit Agent*\n\n"
             f"### Audit Verdict: {verdict_icon} {audit.get('overall_verdict', 'N/A')}\n\n"
             f"| Result | Criteria Passed | Warnings | Failures |\n"
             f"|--------|-----------------|----------|----------|\n"
