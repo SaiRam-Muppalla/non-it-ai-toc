@@ -123,8 +123,6 @@ Non-technical employees with little or no prior AI or programming experience. Co
 
 ## 4. Industry Analysis
 
-*Output from Agent 1 — Industry Analysis Agent*
-
 ### Export Industry Workflow Overview
 
 ```
@@ -234,8 +232,6 @@ An export company operates across multiple interdependent functions:
 
 ## 5. Full Curriculum Table of Contents
 
-*Output from Agent 2 — Corporate L&D Architect Agent*
-
 | Module | Title | Duration |
 |--------|-------|----------|
 | 1 | Introduction to AI for Business | 2 hours |
@@ -255,8 +251,6 @@ An export company operates across multiple interdependent functions:
 ---
 
 ## 6. Detailed Module Breakdown
-
-*Output from Agent 2 — Corporate L&D Architect Agent*
 
 ### Module 1: Introduction to AI for Business
 
@@ -650,9 +644,7 @@ An export company operates across multiple interdependent functions:
 
 ## 7. Tools and Platforms
 
-*Output from Agent 3 — Tool Discovery Agent*
-
-All tools are recommended for non-technical employees. No coding or installation expertise required.
+All tools listed below are recommended for non-technical employees. No coding or installation expertise is required.
 
 
 ### 1. ChatGPT (by OpenAI)
@@ -858,8 +850,6 @@ Write an Excel formula that adds up all values in column C where column A says '
 ---
 
 ## 8. Business Use Cases
-
-*Output from Agent 4 — Corporate Use Case Design Agent*
 
 
 ### Accounts Team
@@ -1244,8 +1234,6 @@ RULE: Always use YYYY-MM-DD format for dates so files sort correctly.
 
 ## 9. Hands-on Exercises
 
-*Output from Agent 5 — Hands-on Exercise Design Agent*
-
 
 ### Exercise 1: Clean a Messy Spreadsheet Using AI
 
@@ -1576,8 +1564,6 @@ Key rule to remember: If the data would cause harm if leaked, do not put it in A
 
 ## 10. Training Delivery Plan
 
-*Output from Agent 6 — Training Delivery Design Agent*
-
 ### Programme Overview
 
 | Parameter | Detail |
@@ -1685,8 +1671,6 @@ A 2-day immersive format is recommended over a webinar series because:
 
 ## 11. Trainer Guidelines
 
-*Output from Agent 6 — Training Delivery Design Agent*
-
 ### Core Trainer Principles
 
 1. Speak in plain language throughout — avoid AI jargon at all times
@@ -1752,15 +1736,13 @@ Each participant writes 3 AI tasks they will use in their real job starting next
 
 ## 12. AI Safety and Compliance
 
-*Output from Agent 7 — Security & Compliance Agent*
-
 AI tools offer tremendous productivity benefits, but they also introduce data security and privacy risks if used carelessly. In a business context — especially in the export industry where you handle buyer contracts, pricing, banking details, and regulatory documents — it is critical that employees know the boundaries of safe AI usage.
 
 This section establishes the AI Safety Framework for the training programme, covering what data employees can and cannot share with AI tools, and how to use AI responsibly and professionally.
 
 ### Data Privacy Guidelines
 
-**Golden Rule:** The Golden Rule: If data would cause harm to the company or clients if it became public, do NOT enter it into any AI tool.
+**Golden Rule:** If data would cause harm to the company or clients if it became public, do NOT enter it into any AI tool.
 
 **Safe to use with AI:**
 
@@ -1860,8 +1842,6 @@ If employees stop applying their own judgement and rely entirely on AI outputs, 
 
 ## 13. Post-Training Adoption Plan
 
-*Output from Agent 7 — Security & Compliance Agent*
-
 ### Week 1 — Immediate Actions
 
 - Each participant implements at least 1 AI task from their personal prompt library
@@ -1894,8 +1874,6 @@ If employees stop applying their own judgement and rely entirely on AI outputs, 
 ---
 
 ## 14. Internal Audit Review
-
-*Output from Agent 8 — L&D Quality Audit Agent*
 
 ### Audit Verdict: ✅ PASS
 
